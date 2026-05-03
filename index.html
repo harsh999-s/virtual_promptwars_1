@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VotePath AI - Understand the Indian election process, timelines, and steps with confidence through our interactive educational guide.">
+    <title>VotePath AI | Election Process Education</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container nav-container">
+            <div class="logo">
+                <i data-lucide="shield-check" class="logo-icon"></i>
+                <span class="logo-text"><span class="tricolor-blue">Vote</span>Path <span class="tricolor-orange">AI</span></span>
+            </div>
+            <nav class="nav-links" id="main-nav">
+                <a href="#hero">Home</a>
+                <a href="#timeline">Timeline</a>
+                <a href="#how-it-works">How to Vote</a>
+                <a href="#checklist">Checklist</a>
+                <a href="#myths">Myths vs Facts</a>
+                <a href="#chat">Ask Anything</a>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode">
+                    <i data-lucide="moon" id="moon-icon"></i>
+                    <i data-lucide="sun" id="sun-icon" class="hidden"></i>
+                </button>
+                <button class="mobile-menu-toggle" aria-label="Open Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero-content">
+                <div class="badge">
+                    <span class="badge-dot"></span> Educational & Interactive
+                </div>
+                <h1 class="hero-title"><span>Vote</span>Path <span class="tricolor-orange">AI</span></h1>
+                <p class="hero-description">The ultimate guide to Indian elections. Understand your rights, follow the process, and cast your vote with confidence.</p>
+                <div class="hero-btns">
+                    <a href="#checklist" class="btn btn-primary">Start Your Election Guide</a>
+                    <a href="#timeline" class="btn btn-secondary">Explore Timeline</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Abstract civic tech illustration placeholder -->
+                <div class="visual-circle"></div>
+                <div class="visual-card-float card-1">
+                    <i data-lucide="user-check"></i>
+                    <span>Register</span>
+                </div>
+                <div class="visual-card-float card-2">
+                    <i data-lucide="vote"></i>
+                    <span>Vote</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Election Timeline Section -->
+        <section id="timeline" class="section timeline-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Election Timeline</h2>
+                    <p class="section-subtitle">A clear roadmap of the democratic process, from announcement to results.</p>
+                </div>
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    <div class="timeline-items">
+                        <div class="timeline-item" data-index="0">
+                            <div class="timeline-icon"><i data-lucide="clipboard-check"></i></div>
+                            <div class="timeline-card">
+                                <h3>1. Voter Registration</h3>
+                                <p>The foundation of voting. Citizens verify their names on the electoral roll or register if they haven't yet.</p>
+                                <div class="timeline-detail hidden">
+                                    <p>Check your status at the National Voters' Service Portal (NVSP). Registration typically closes shortly after the election is announced.</p>
+                                </div>
+                                <button class="expand-btn">Learn More <i data-lucide="chevron-down"></i></button>
+                            </div>
+                        </div>
+                        <div class="timeline-item" data-index="1">
+                            <div class="timeline-icon"><i data-lucide="file-text"></i></div>
+                            <div class="timeline-card">
+                                <h3>2. Candidate Nomination</h3>
+                                <p>Prospective representatives file their nominations and affidavits detailing their background and assets.</p>
+                                <div class="timeline-detail hidden">
+                                    <p>The Election Commission scrutinizes nominations to ensure eligibility before finalizing the list of candidates.</p>
+                                </div>
+                                <button class="expand-btn">Learn More <i data-lucide="chevron-down"></i></button>
+                            </div>
+                        </div>
+                        <div class="timeline-item" data-index="2">
+                            <div class="timeline-icon"><i data-lucide="megaphone"></i></div>
+                            <div class="timeline-card">
+                                <h3>3. Campaigning</h3>
+                                <p>Candidates and parties present their manifestos and visions to the public to seek support.</p>
+                                <div class="timeline-detail hidden">
+                                    <p>Campaigning must follow the Model Code of Conduct and must stop 48 hours before the conclusion of polling.</p>
+                                </div>
+                                <button class="expand-btn">Learn More <i data-lucide="chevron-down"></i></button>
+                            </div>
+                        </div>
+                        <div class="timeline-item" data-index="3">
+                            <div class="timeline-icon"><i data-lucide="fingerprint"></i></div>
+                            <div class="timeline-card">
+                                <h3>4. Polling Day</h3>
+                                <p>The core event where registered voters visit their assigned booths to cast their secret ballots.</p>
+                                <div class="timeline-detail hidden">
+                                    <p>Polling usually happens from 7 AM to 6 PM. Remember to carry your EPIC card or a valid alternate ID.</p>
+                                </div>
+                                <button class="expand-btn">Learn More <i data-lucide="chevron-down"></i></button>
+                            </div>
+                        </div>
+                        <div class="timeline-item" data-index="4">
+                            <div class="timeline-icon"><i data-lucide="bar-chart-2"></i></div>
+                            <div class="timeline-card">
+                                <h3>5. Counting of Votes</h3>
+                                <p>EVMs are opened in secure centers, and votes are counted in the presence of party agents.</p>
+                                <div class="timeline-detail hidden">
+                                    <p>VVPAT slips are also verified for a randomized sample of booths to ensure total transparency.</p>
+                                </div>
+                                <button class="expand-btn">Learn More <i data-lucide="chevron-down"></i></button>
+                            </div>
+                        </div>
+                        <div class="timeline-item" data-index="5">
+                            <div class="timeline-icon"><i data-lucide="landmark"></i></div>
+                            <div class="timeline-card">
+                                <h3>6. Results & Formation</h3>
+                                <p>The winners are declared, and the party or coalition with a majority forms the government.</p>
+                                <div class="timeline-detail hidden">
+                                    <p>The newly elected members take their oaths, and the legislative body begins its new term.</p>
+                                </div>
+                                <button class="expand-btn">Learn More <i data-lucide="chevron-down"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How Voting Works Section -->
+        <section id="how-it-works" class="section voting-steps-section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">How Voting Works</h2>
+                    <p class="section-subtitle">A simple step-by-step guide to the polling booth process.</p>
+                </div>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-num">01</div>
+                        <h3>Identity Verification</h3>
+                        <p>Polling officials will check your name on the voter list and verify your ID (EPIC card or alternate).</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-num">02</div>
+                        <h3>Finger Inking</h3>
+                        <p>An official will apply indelible ink to your left forefinger and take your signature in the register.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-num">03</div>
+                        <h3>Slip Collection</h3>
+                        <p>You will be handed a voter slip and proceed to the third polling official before entering the booth.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-num">04</div>
+                        <h3>The Voting Booth</h3>
+                        <p>In total privacy, press the blue button next to the candidate/symbol of your choice on the EVM.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-num">05</div>
+                        <h3>VVPAT Confirmation</h3>
+                        <p>A slip will appear in the VVPAT window for 7 seconds showing your choice before falling into the box.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Personalized Checklist Assistant -->
+        <section id="checklist" class="section checklist-section">
+            <div class="container">
+                <div class="checklist-grid">
+                    <div class="checklist-info">
+                        <h2 class="section-title">Personalized Checklist</h2>
+                        <p>Answer a few quick questions to get a custom roadmap for your voting day.</p>
+                        <ul class="checklist-features">
+                            <li><i data-lucide="check-circle-2"></i> Tailored for first-time voters</li>
+                            <li><i data-lucide="check-circle-2"></i> Instant document guide</li>
+                            <li><i data-lucide="check-circle-2"></i> Practical polling tips</li>
+                        </ul>
+                    </div>
+                    <div class="checklist-form-card card">
+                        <form id="checklist-form">
+                            <div class="form-group">
+                                <label>Are you a first-time voter?</label>
+                                <div class="radio-group">
+                                    <label><input type="radio" name="first-time" value="yes" required> Yes</label>
+                                    <label><input type="radio" name="first-time" value="no"> No</label>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Do you have a Voter ID (EPIC)?</label>
+                                <div class="radio-group">
+                                    <label><input type="radio" name="has-id" value="yes" required> Yes</label>
+                                    <label><input type="radio" name="has-id" value="no"> No</label>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Is your name in the Electoral Roll?</label>
+                                <div class="radio-group">
+                                    <label><input type="radio" name="on-roll" value="yes" required> Yes</label>
+                                    <label><input type="radio" name="on-roll" value="no"> Not Sure</label>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Do you know your Polling Booth?</label>
+                                <div class="radio-group">
+                                    <label><input type="radio" name="know-booth" value="yes" required> Yes</label>
+                                    <label><input type="radio" name="know-booth" value="no"> No</label>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Generate My Checklist</button>
+                        </form>
+                        <div id="checklist-results" class="hidden">
+                            <h3>Your Personalized Action Plan</h3>
+                            <ul id="results-list"></ul>
+                            <button id="reset-checklist" class="btn btn-text">Edit Answers</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Myth vs Fact Section -->
+        <section id="myths" class="section myths-section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Democracy <span class="tricolor-orange">Myths</span> & <span class="tricolor-green">Facts</span></h2>
+                    <p class="section-subtitle">Let's clear the air about the voting process with verified information.</p>
+                </div>
+                <div class="myths-grid">
+                    <div class="myth-card">
+                        <div class="myth-header">
+                            <span class="myth-label">MYTH #1</span>
+                            <p>I cannot vote if I don't have my physical Voter ID (EPIC) card.</p>
+                        </div>
+                        <div class="fact-body">
+                            <span class="fact-label">THE REAL FACT</span>
+                            <p>If your name is on the electoral roll, you can vote using any of the <strong>12 alternate valid IDs</strong> like Aadhaar, PAN, or Passport. The card is for identification, not the sole permission.</p>
+                        </div>
+                    </div>
+                    <div class="myth-card">
+                        <div class="myth-header">
+                            <span class="myth-label">MYTH #2</span>
+                            <p>EVM machines can be hacked remotely via Bluetooth or Wi-Fi.</p>
+                        </div>
+                        <div class="fact-body">
+                            <span class="fact-label">THE REAL FACT</span>
+                            <p>EVMs are <strong>standalone machines</strong> with no internet, wireless, or network connectivity. They are strictly offline and hardware-locked.</p>
+                        </div>
+                    </div>
+                    <div class="myth-card">
+                        <div class="myth-header">
+                            <span class="myth-label">MYTH #3</span>
+                            <p>VVPAT is just a display and doesn't affect the final count.</p>
+                        </div>
+                        <div class="fact-body">
+                            <span class="fact-label">THE REAL FACT</span>
+                            <p>VVPAT slips provide a <strong>physical audit trail</strong>. A random sample of VVPAT slips from 5 polling stations per constituency is mandatorily counted to verify the EVM results.</p>
+                        </div>
+                    </div>
+                    <div class="myth-card">
+                        <div class="myth-header">
+                            <span class="myth-label">MYTH #4</span>
+                            <p>If I am away from my city, I can vote from any booth.</p>
+                        </div>
+                        <div class="fact-body">
+                            <span class="fact-label">THE REAL FACT</span>
+                            <p>You can <strong>only vote at the specific booth</strong> where your name is registered. Remote voting is currently only available for specific categories like service voters.</p>
+                        </div>
+                    </div>
+                    <div class="myth-card">
+                        <div class="myth-header">
+                            <span class="myth-label">MYTH #5</span>
+                            <p>My vote is not secret; officials can see who I voted for.</p>
+                        </div>
+                        <div class="fact-body">
+                            <span class="fact-label">THE REAL FACT</span>
+                            <p>The <strong>Right to Secrecy</strong> is fundamental. The voting booth is enclosed, and the EVM does not record any identifiable voter data with the vote.</p>
+                        </div>
+                    </div>
+                    <div class="myth-card">
+                        <div class="myth-header">
+                            <span class="myth-label">MYTH #6</span>
+                            <p>I can register to vote on the same day as the election.</p>
+                        </div>
+                        <div class="fact-body">
+                            <span class="fact-label">THE REAL FACT</span>
+                            <p>Voter registration <strong>closes 2-3 weeks before</strong> the election. Always check your status on the NVSP portal well in advance.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ask Anything Section -->
+        <section id="chat" class="section chat-section">
+            <div class="container">
+                <div class="chat-container card">
+                    <div class="chat-header">
+                        <div class="chat-status">
+                            <span class="status-dot"></span>
+                            <div>
+                                <h3>VotePath Assistant</h3>
+                                <p>Educational AI Guide</p>
+                            </div>
+                        </div>
+                        <i data-lucide="info" class="chat-info-icon" title="This is an educational guide, not an official ECI service."></i>
+                    </div>
+                    <div id="chat-messages" class="chat-messages">
+                        <div class="message assistant">
+                            <p>Namaste! I'm your VotePath Assistant. Ask me anything about the Indian election process, documents needed, or how to use an EVM.</p>
+                        </div>
+                    </div>
+                    <div class="chat-suggestions">
+                        <button class="suggestion-btn">What documents do I need?</button>
+                        <button class="suggestion-btn">How does VVPAT work?</button>
+                        <button class="suggestion-btn">What is the Model Code of Conduct?</button>
+                    </div>
+                    <form id="chat-form" class="chat-input-area">
+                        <input type="text" id="user-input" placeholder="Type your question here..." autocomplete="off">
+                        <button type="submit" class="btn btn-primary icon-btn" aria-label="Send Message">
+                            <i data-lucide="send"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i data-lucide="shield-check" class="logo-icon"></i>
+                        <span class="logo-text"><span class="tricolor-blue">Vote</span>Path <span class="tricolor-orange">AI</span></span>
+                    </div>
+                    <p>Empowering every citizen with the knowledge to participate in the world's largest democracy. Your vote, your voice, your path.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#timeline">Process Timeline</a>
+                    <a href="#how-it-works">Voting Steps</a>
+                    <a href="#checklist">Checklist</a>
+                    <a href="#myths">Myth vs Fact</a>
+                </div>
+                <div class="footer-official">
+                    <h4>Official Resources</h4>
+                    <a href="https://voters.eci.gov.in/" target="_blank">ECI Voter Portal <i data-lucide="external-link"></i></a>
+                    <a href="https://eci.gov.in/" target="_blank">Election Commission <i data-lucide="external-link"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 VotePath AI. This is an educational project for Hack2Skill PromptWars.</p>
+                <div class="disclaimer">
+                    <i data-lucide="alert-triangle"></i>
+                    <span><strong>Disclaimer:</strong> This application is an educational guide and is NOT affiliated with the Election Commission of India. Always verify critical information from official sources.</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
